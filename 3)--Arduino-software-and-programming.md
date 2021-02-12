@@ -13,8 +13,9 @@ Few hints :
 1) if the PI is not connected or does not boot, the ATTINY must have to start the relay. Otherwise the printer will never work. With the sensing/waiting portion, we have to "manually" start it. This is an extra test during the initial configuration.
 
 **What I used : **
-Visual Studio Code to write in C
-Arduino to compile and program
-this link to setup the ATTINY1614 into arduino : https://create.arduino.cc/projecthub/john-bradnam/using-the-new-attiny-processors-with-arduino-ide-612185
-this link to create my own UPDI programmer with an Arduino nano and the cap on the RESET pin : https://www.hackster.io/john-bradnam/create-your-own-updi-programmer-1e55f1
-this github project from Spence Konde (aka Dr. Azzy) : https://github.com/SpenceKonde/megaTinyCore
+
+* Visual Studio Code to write in C
+* Arduino to compile and program
+* this link to setup the ATTINY1614 into arduino : https://create.arduino.cc/projecthub/john-bradnam/using-the-new-attiny-processors-with-arduino-ide-612185
+* this link to create my own UPDI programmer with an Arduino nano and the cap on the RESET pin : https://www.hackster.io/john-bradnam/create-your-own-updi-programmer-1e55f1
+* this github project from Spence Konde (aka Dr. Azzy) : https://github.com/SpenceKonde/megaTinyCore
