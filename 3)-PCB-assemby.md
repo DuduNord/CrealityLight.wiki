@@ -1,0 +1,5 @@
+Nothing reall difficult here.
+The SMD resistor are not too small.
+I decided not to mount the relay as I have been able to put it on the main 24V PSU location. After disassembling everything, I put it just on the ouptut screw. I had purchased an "automotive one" (~2€) : 24V/40A hopefully that will last some time. Also this relay does not require to solder wires on the pin as it has some big metal connector. For the main power, I just have to use some cables from an old wasing machine. 
+The relay reference : "JD1912" // picture in this project.
+Make sure to get a connector on the 3.3V, to be able to disconnect the ATTINY from the PI. And make sure to properly solder the 3.3V wire on the RPI pin. Many times for me, the soldering pad was weak and the wire got disconnected. Just think about a potential short circuit on the board, if the wire is floating around...
