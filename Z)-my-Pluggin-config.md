@@ -1,6 +1,6 @@
 ### TurnOff service : 
 https://www.instructables.com/Simple-Raspberry-Pi-Shutdown-Button/ with :
-```import RPi.GPIO as GPIO
+``` import RPi.GPIO as GPIO
 import os
 
 gpio_pin_number=21
@@ -11,7 +11,8 @@ try:
     os.system("sudo shutdown -h now")
 except:
     pass
-GPIO.cleanup()```
+GPIO.cleanup() 
+```
 Note : the cleanup command may make some strange things when the RPI does turn of, like restarting LEDs or relay
 
 ### Autoscroll (0.0.3) 
@@ -26,7 +27,8 @@ G29
 M155 S3     ; reset temperature reporting
 M190 S0  ; (optional) wait for the bed to get up to temperature
 M109 S0  ; (optional) Set target temperature and wait (if heating up)
-G28            ; home all axes```
+G28            ; home all axes
+```
 
 ### BetterHeaterTimeout (1.3.0) 
 Timout at 300s
