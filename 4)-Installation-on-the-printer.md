@@ -6,6 +6,7 @@ To mount everything on the printer, I made some stuff:
 - the model does implement a cap, but it is too diffcult to mount. I had to cut a small portion that should be inserted in the base.
 3) a plastic support for the emergency push button. The Freecad model is in copy with the STL. 
 - the model is not perfect, and I would have to modify it a bit. So please make a try and change what you need.
+4) the support for the RPI Camera : https://www.thingiverse.com/thing:3294512
 
 The ATTINY board will be mounted on the back of the PI. 
 
