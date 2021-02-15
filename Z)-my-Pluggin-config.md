@@ -54,3 +54,5 @@ Gcode M112 with big button
 assigned tab : gcodeviewer : far fa-eye // control : fas fa-expand-arrows-alt // temperature : fab fa-hotjar // bedvisu : fas fa-balance-scale // webcamtab : fas fa-video // octolapse : fas fa-fighter-jet
 hidden tab : terminal : fas fa-edit //  timelapse : fas fa-fighter-jet // plugin_multi_colors : fas fa-database
 ### WebcamTab (0.2.0)
+
+### InlineConfirm and GPIO shutdown to be installed
