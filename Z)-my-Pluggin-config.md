@@ -56,3 +56,4 @@ hidden tab : terminal : fas fa-edit //  timelapse : fas fa-fighter-jet // plugin
 ### WebcamTab (0.2.0)
 
 ### InlineConfirm and GPIO shutdown to be installed
+### need to check OctoRelay to replace octoLight
