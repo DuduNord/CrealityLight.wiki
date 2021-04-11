@@ -19,9 +19,8 @@ The RPI extinction is also selected through the push button :
 
 
 Few hints :
-1) during startup the RPI does activate the pins during some seconds, before Octoprint start. Then your light and the printer will start few seconds, during the boot. then the PI will turn them off. To avoid this, the arduino has to sense the pin and wait the relay to go low before starting the main loop.
-1) same during shutdown, the PI does activate the outputs. So your PI will turn off the printer but the printer will be ON again when the RPI shuts down. This is absolutely not what the board should do. The main issue is that the ATTINY has NO way to know id the RPI is simply turning on the printer or is shutting down. This is something to improve in a potential next version.
-1) if the PI is not connected or does not boot, the ATTINY must have to start the relay. Otherwise the printer will never work. With the sensing/waiting portion, we have to "manually" start it. This is an extra test during the initial configuration.
+1) during startup the Octoprint output signal is not activated. The ATTINY has to wait this signal to go to "1" before turning on the printer or considering a PI turn-off. If the ATTINY does not wait, it will consider the PI as OFF and then will turn it off immediately.
+...
 
 **What I used :**
 
