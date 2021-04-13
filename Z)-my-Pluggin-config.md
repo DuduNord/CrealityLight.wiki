@@ -1,10 +1,10 @@
-### TurnOff service : 
+### out of OctoPrint : TurnOff service (not needed but also work) : 
 https://www.instructables.com/Simple-Raspberry-Pi-Shutdown-Button/ with :
 ``` import RPi.GPIO as GPIO
 import os
 
-gpio_pin_number=21
-GPIO.setmode(GPIO.BCM)
+gpio_pin_number=36
+GPIO.setmode(GPIO.BOARD)
 GPIO.setup(gpio_pin_number, GPIO.IN, pull_up_down=GPIO.PUD_DOWN)
 try:
     GPIO.wait_for_edge(gpio_pin_number, GPIO.RISING)
@@ -57,3 +57,11 @@ hidden tab : terminal : fas fa-edit //  timelapse : fas fa-fighter-jet // plugin
 
 ### InlineConfirm and GPIO shutdown to be installed
 ### need to check OctoRelay to replace octoLight
+
+### List of path to change the GPIO mode (BCM of BOARD) :
+```
+nano ~/oprint/lib/python2.7/site-packages/octoprint_GPIOShutdown/__init__.py
+nano ~/oprint/lib/python2.7/site-packages/octoprint_emergencystopsimplified/__init__.py
+nano ~/oprint/lib/python2.7/site-packages/octoprint_octolight/__init__.py
+nano ~/oprint/lib/python2.7/site-packages/octoprint_psucontrol/__init__.py
+```
