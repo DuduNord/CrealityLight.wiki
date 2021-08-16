@@ -55,6 +55,9 @@ assigned tab : gcodeviewer : far fa-eye // control : fas fa-expand-arrows-alt //
 hidden tab : terminal : fas fa-edit //  timelapse : fas fa-fighter-jet // plugin_multi_colors : fas fa-database
 ### WebcamTab (0.2.0)
 
+To be checked: 
+AutoBIM / Physical Button / OctoPrint-LightControls
+
 ### InlineConfirm and GPIO shutdown to be installed
 ### need to check OctoRelay to replace octoLight
 
