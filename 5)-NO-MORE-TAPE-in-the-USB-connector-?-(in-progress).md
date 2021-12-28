@@ -48,8 +48,11 @@ Here only the 1-1 will be used as, following https://github.com/mvp/uhubctl#rasp
 
 * Secondary hub 1-1.1 (daisy-chained to main): 3 ports, port 1 is used for Ethernet+WiFi, and ports 2 and 3 are wired outside.
 
-Here is the real test : with a normal cable (with no tape) you can turn OFF then ON (respectively) the USB ports with these 2 commands : 
+Here is the real test : with a normal cable (with no tape) you can turn OFF then ON (respectively) the 4 USB ports with these 2 commands (right now, I am not sure that you can turn on/off only one of the 4 ports. for me this is all or nothing, and for the moment, it does work fine for me, as I have only the printer on the USB port): 
 ```
 sudo uhubctl -l 1-1 -p 2 -a 0
 sudo uhubctl -l 1-1 -p 2 -a 1
 ```
+_**Now, why it would not work ?**_
+
+Just becasue this library does also turn off the data communication, but also the USB hub itself (from what I see). So when the printer is connected, detected by octoprint, turning off the USB power does also terminate the communication. NO WAY TO PRINT then...  
