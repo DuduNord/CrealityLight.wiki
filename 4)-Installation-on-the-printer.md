@@ -8,7 +8,8 @@ To mount everything on the printer, I made some stuff:
 - the model is not perfect, and I would have to modify it a bit. So please make a try and change what you need.
 4) the support for the RPI Camera : https://www.thingiverse.com/thing:3294512
 
-The ATTINY board will be mounted on the back of the PI. 
+The ATTINY board will be mounted on the back of the PI. See below how to connect the different sensors and LEDs/relay : 
+![](https://github.com/DuduNord/CrealityLight/blob/main/For_Wiki/CrealityLightConnection.png)
 
 As I said the relay is inside the 24V PSU. I did not take a pictures. From there, 5 wires goes out to the main board :
 1) the 2 main wires to power-up the printer (24V from the relay and GND from the power supply)
