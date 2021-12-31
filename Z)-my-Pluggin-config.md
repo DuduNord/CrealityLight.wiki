@@ -35,24 +35,34 @@ Timout at 300s
 ### Creality-2x-temperature-reporting-fix (0.0.4) 
 ### DisplayLayerProgress Plugin (1.25.4) 
 All by default 
+### Emergency Stop Simplified (0.1.1) 
 ### Exclude Region (0.3.0) 
 All by default 
 ### Floating Navbar (0.3.4)
 ### Fullscreen Plugin (0.0.6) 
-### LightsOut (0.1.2)
+### LightsOut (0.1.2) (Removed)
 All by default 
+### GPIO Control (1.0.1) 
+### GPIO Shutdown (1.0.4) 
+### InlineConfirm (1.1.4)
+### LED Strip Control (0.3.7)
+### LightsOut (0.1.2)
 ### Multi Colors (1.0.17)
+### OctoKlipper (0.3.2)
 ### Octolapse (0.4.1) 
 ### OctoLight (0.1.1)
 Pin 38 not inverted
+### Octoprint-Display-ETA (1.1.3)
 ### PSU Control (0.1.11)
 GPIO mode : "Board" with pin 37 (inverted)
 Automatic turn on with connect when power on and off with 5mn delay and 50° limit
 ### Simple Emergency Stop (1.0.4)
 Gcode M112 with big button
+### Smart Filament Sensor (1.1.5.3)
 ### Tab Order (0.5.12)
 assigned tab : gcodeviewer : far fa-eye // control : fas fa-expand-arrows-alt // temperature : fab fa-hotjar // bedvisu : fas fa-balance-scale // webcamtab : fas fa-video // octolapse : fas fa-fighter-jet
 hidden tab : terminal : fas fa-edit //  timelapse : fas fa-fighter-jet // plugin_multi_colors : fas fa-database
+### Top Temp (0.0.1.7)
 ### WebcamTab (0.2.0)
 
 To be checked: 
