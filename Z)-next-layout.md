@@ -1,0 +1,1 @@
+Nothing really to change inthe layout. I have only one remark : the connectors are a bit "weak" and the different wires seem to move and be disconnected easily. So I would recommend to use "stong connectors" with real clips (just to avoid reversing the connector) in your version.
