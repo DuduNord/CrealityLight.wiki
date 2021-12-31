@@ -81,3 +81,32 @@ nano ~/oprint/lib/python2.7/site-packages/octoprint_psucontrol/__init__.py
 
 ### Safety Printer
 ### Print Scheduler
+
+
+BACKUP : list of plugin detected when I run the Python3 upgrade (https://octoprint.org/blog/2020/09/10/upgrade-to-py3/)  > should be in line with the list that has been updated in this page. Plugins installed and detected :
+
+- DisplayLayerProgress Plugin
+- GPIO Control
+- Creality-2x-temperature-reporting-fix
+- Fullscreen Plugin
+- Top Temp
+- Tab Order
+- Emergency Stop Simplified
+- Autoscroll
+- BetterHeaterTimeout
+- OctoKlipper
+- WebcamTab
+- InlineConfirm
+- Bed Visualizer
+- Smart Filament Sensor
+- LED Strip Control
+- Simple Emergency Stop
+- Octoprint-Display-ETA
+- LightsOut
+- Multi Colors
+- Exclude Region
+- GPIO Shutdown
+- Floating Navbar
+- PSU Control
+- OctoLight
+- Octolapse
