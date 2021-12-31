@@ -110,3 +110,8 @@ BACKUP : list of plugin detected when I run the Python3 upgrade (https://octopri
 - PSU Control
 - OctoLight
 - Octolapse
+
+## instal Octodash
+Start from fresh Octoprint through the official pi installer
+install the LCD drivers with this tutorial > https://forums.raspberrypi.com/viewtopic.php?t=238060
+install manually Octodash with  > https://github.com/UnchartedBull/OctoDash/wiki/Installation#manual-installation
