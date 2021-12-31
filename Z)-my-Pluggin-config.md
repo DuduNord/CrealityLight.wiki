@@ -115,3 +115,4 @@ BACKUP : list of plugin detected when I run the Python3 upgrade (https://octopri
 Start from fresh Octoprint through the official pi installer
 install the LCD drivers with this tutorial > https://forums.raspberrypi.com/viewtopic.php?t=238060
 install manually Octodash with  > https://github.com/UnchartedBull/OctoDash/wiki/Installation#manual-installation
+but get only a line on top left of the screen > need to check "Cannot open display, Xinit failing" at https://github.com/UnchartedBull/OctoDash/wiki/Troubleshooting
