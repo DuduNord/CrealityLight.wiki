@@ -68,3 +68,6 @@ nano ~/oprint/lib/python2.7/site-packages/octoprint_emergencystopsimplified/__in
 nano ~/oprint/lib/python2.7/site-packages/octoprint_octolight/__init__.py
 nano ~/oprint/lib/python2.7/site-packages/octoprint_psucontrol/__init__.py
 ```
+
+### Safety Printer
+### Print Scheduler
