@@ -65,7 +65,7 @@ hidden tab : terminal : fas fa-edit //  timelapse : fas fa-fighter-jet // plugin
 ### Top Temp (0.0.1.7)
 ### WebcamTab (0.2.0)
 
-To be checked: 
+_**To be checked: **_
 AutoBIM / Physical Button / OctoPrint-LightControls
 
 ### InlineConfirm and GPIO shutdown to be installed
@@ -81,6 +81,9 @@ nano ~/oprint/lib/python2.7/site-packages/octoprint_psucontrol/__init__.py
 
 ### Safety Printer
 ### Print Scheduler
+### PrintTimeGenius
+### Dashboard
+### The Spaghetti Detective
 
 
 BACKUP : list of plugin detected when I run the Python3 upgrade (https://octoprint.org/blog/2020/09/10/upgrade-to-py3/)  > should be in line with the list that has been updated in this page. Plugins installed and detected :
