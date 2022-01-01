@@ -1,4 +1,10 @@
 No real issue with octoprint. Just have one printing issue, where my extruder is constantly blocked with no reason. After removing everything, I guess that I did not screw everytihng properly becasue I got a lot of material around. I guess also that my hothend is going too hot.... I have then tried to change everything, more especially the temperature sensor, but... i break my motherboard by remounting everything and I am waiting the new one. 50€ on the web when my friend got it for 18€ around 1yr and half ago. Component issue ? is it due to the STM ?? 
+
+Anyway, I need to change the board and then think about the firmware to install. Then I found the perfect youtube video from [ JSTECH](https://www.youtube.com/channel/UCEnNq7HN3JwuOjVAEmzGEbw) describing Chrostophe's firmware and addons [here ](https://www.youtube.com/watch?v=IqZKnMexr8E).
+
+So let's try !!!
+
+My Hothend issue here :
 ![](https://github.com/DuduNord/CrealityLight/blob/main/For_Wiki/Issue1.jpg)
 ![](https://github.com/DuduNord/CrealityLight/blob/main/For_Wiki/Issue2.jpg)
 ![](https://github.com/DuduNord/CrealityLight/blob/main/For_Wiki/Issue3.jpg)
