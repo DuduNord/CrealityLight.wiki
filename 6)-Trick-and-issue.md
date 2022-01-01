@@ -2,7 +2,7 @@ No real issue with octoprint. Just have one printing issue, where my extruder is
 
 Anyway, I need to change the board and then think about the firmware to install. Then I found the perfect [youtube video](https://www.youtube.com/watch?v=IqZKnMexr8E) from [JSTECH](https://www.youtube.com/channel/UCEnNq7HN3JwuOjVAEmzGEbw) describing Christophe's firmware and addons [here ](https://github.com/tititopher68-dev/Marlin).
 
-So let's try !!!
+So let's try !!! And then add the script in Cura to get the layer info on the screen. 
 
 My Hothend issue here :
 ![](https://github.com/DuduNord/CrealityLight/blob/main/For_Wiki/Issue1.jpg)
