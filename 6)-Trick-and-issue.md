@@ -6,7 +6,7 @@ So let's try !!!
 1. I take the configuration for the UBL+BLTouch on the dedicated connector (\Marlin-Ender_3_V2_Extensible_UI\Configuration_Files\UBL-BLTouch-10x10\Avec BLT sur connecteur propre\v427)
 2. Copy the 2 files in the Marlin folder and compile
 3. Copy the BIN file and also the folder for the display (do not forget to flash also the display)
-And it works !! Easier bed leveling with a better display. Perfect !!
+And it works !! Easier bed leveling with a better display, auto PID tuning for the bed and the hotend... Perfect !!
 
 And then add the script in Cura to get the layer info on the screen. Small reminder, I also need to find an easy way to change filament in Cura or in Octoprint....
 
