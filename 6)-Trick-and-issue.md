@@ -11,10 +11,57 @@ And it works !! Easier bed leveling with a better display, auto PID tuning for t
 And then add the script in Cura to get the layer info on the screen. Small reminder, I also need to find an easy way to change filament in Cura or in Octoprint....
 
 # Beggining of the print : 
+; BED LEVELING
+M280 P0 S160 ;
+G4 P100 ;
+G28 ; Autohome
+G29 P1 ; Effectue un Mesh
+G29 P3 T ; Calcul des points à interférer et complète les points manquants
+G29 S0 ; stocke le Mesh
+G29 A ; Active l’UBL
+G29 L0
+G29 J2 ; Ajuste le Mesh à la géométrie du Bed
+G29 F 2 ; en option :la correction se fera sur les 2 premières couches
+; Melody 
+M300 S294 P220 ;N1 D4 1/8
+M300 S20000 P20
+M300 S311 P220 ;N2 D#4 1/8
+M300 S20000 P20
+M300 S330 P220 ;N3 E4 1/8
+M300 S20000 P20
+
+ANCIENNE CONFIG
+M104 S180 ;pre-heat to 180C
+M105 ;not sure if this is necessary
+M190 S{material_bed_temperature}
+M109 S{material_print_temperature}
+M82
+
+; Ender 3 Custom Start G-code
+G92 E0 ; Reset Extruder
+G28 ; Home all axes
+
+G29 ; Auto bed leveling
+G1 Z2.0 F3000 ; Move Z Axis up little to prevent scratching of Heat Bed
+G1 X0.1 Y20 Z0.3 F5000.0 ; Move to start position
+G1 X0.1 Y200.0 Z0.3 F1500.0 E15 ; Draw the first line
+G1 X0.4 Y200.0 Z0.3 F5000.0 ; Move to side a little
+G1 X0.4 Y20 Z0.3 F1500.0 E30 ; Draw the second line
+G92 E0 ; Reset Extruder
+G1 Z2.0 F3000 ; Move Z Axis up little to prevent scratching of Heat Bed
+G1 X5 Y20 Z0.3 F5000.0 ; Move over to prevent blob squish
+
+
 
 
 # End of the print :
 Melody 
+M300 S294 P220 ;N1 D4 1/8
+M300 S20000 P20
+M300 S311 P220 ;N2 D#4 1/8
+M300 S20000 P20
+M300 S330 P220 ;N3 E4 1/8
+M300 S20000 P20
 
 My Hothend issue here :
 ![](https://github.com/DuduNord/CrealityLight/blob/main/For_Wiki/Issue1.jpg)
