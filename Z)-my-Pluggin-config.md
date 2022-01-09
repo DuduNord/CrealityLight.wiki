@@ -16,8 +16,9 @@ GPIO.cleanup()
 Note : the cleanup command may make some strange things when the RPI does turn of, like restarting LEDs or relay
 
 ### Autoscroll (0.0.3) 
-### Bed Visualizer (1.0.0) 
-GCODE :
+Turn on/off terminal autoscroll when scrolling up/down. No config.
+### Bed Visualizer (1.0.0) (not activated)
+GCODE WITH PREVIOUS CREALITY FIRMWARE THAT HAD A 5*5 BLT MESH ON EACH PRINT :
 ```G28            ; home all axes
 M190 S50  ; (optional) wait for the bed to get up to temperature
 M109 S180   ; (optional) Set target temperature and wait (if heating up)
@@ -31,39 +32,55 @@ G28            ; home all axes
 ```
 
 ### BetterHeaterTimeout (1.3.0) 
-Timout at 300s
+Turns off heaters after specified time being on and unused. Timout at 300s for Bed and Hotend.
 ### Creality-2x-temperature-reporting-fix (0.0.4) 
-### DisplayLayerProgress Plugin (1.25.4) 
+Fixes the temperature reporting from Creality printers. No config
+### DisplayLayerProgress Plugin (1.25.4) (not installed)
 All by default 
 ### Emergency Stop Simplified (0.1.1) 
+Simple plugin reacting to a physical emergency stop button.
 ### Exclude Region (0.3.0) 
-All by default 
+Adds the ability to prevent printing within rectangular or circular regions of the currently active gcode file. All by default 
 ### Floating Navbar (0.3.4)
+Simple plugin that makes the navbar float and always display on top. No config
 ### Fullscreen Plugin (0.0.6) 
 ### LightsOut (0.1.2) (Removed)
 All by default 
-### GPIO Control (1.0.1) 
+### GPIO Control (1.0.1) (cannot be installed)
 ### GPIO Shutdown (1.0.4) 
+A plugin that shutdown the Rasperry Pi if you connect ground to one of the selected GPIO ports.
 ### InlineConfirm (1.1.4)
-### LED Strip Control (0.3.7)
-### LightsOut (0.1.2)
+Removes the confirm dialogs from the print state controls and replaces them with clicking the button twice.
+### LED Strip Control (0.3.7) (not installed)
+Control RGB LED Strips via your Raspberry Pi and GCode.
+### LightsOut (0.1.2) (not installed)
+Automatically shuts off lights after some delay when printing completes
 ### Multi Colors (1.0.17)
-### OctoKlipper (0.3.2)
-### Octolapse (0.4.1) 
-### OctoLight (0.1.1)
+Inject GCODE at specified layers to allow multi color printing.
+### OctoKlipper (0.3.2) (not installed)
+A plugin for a better integration of Klipper into OctoPrint.
+### Octolapse (0.4.1) (disabled for the moment)
+Create stabilized timelapses of your 3d prints. Highly customizable, loads of presets, lots of fun.
+### OctoLight (0.1.1) (not installed, replace by OctoRelay)
 Pin 38 not inverted
-### Octoprint-Display-ETA (1.1.3)
+### Octoprint-Display-ETA (1.1.3) (not installed)
 ### PSU Control (0.1.11)
+Control ATX/AUX power supply.
 GPIO mode : "Board" with pin 37 (inverted)
 Automatic turn on with connect when power on and off with 5mn delay and 50° limit
 ### Simple Emergency Stop (1.0.4)
+A simple plugin that add an emergency stop buton on NavBar.
 Gcode M112 with big button
-### Smart Filament Sensor (1.1.5.3)
+### Smart Filament Sensor (1.1.5.3) (disabled)
+A plugin to directly add Smart Filament Sensors like BigTreeTech Smart Filament Sensor to Octoprint.
 ### Tab Order (0.5.12)
+Simple plugin to allow reordering of tabs within OctoPrint.
 assigned tab : gcodeviewer : far fa-eye // control : fas fa-expand-arrows-alt // temperature : fab fa-hotjar // bedvisu : fas fa-balance-scale // webcamtab : fas fa-video // octolapse : fas fa-fighter-jet
 hidden tab : terminal : fas fa-edit //  timelapse : fas fa-fighter-jet // plugin_multi_colors : fas fa-database
 ### Top Temp (0.0.1.7)
+Show the temperatures of everything in the navbar/topbar of OctoPrint. It can display the hotend, chamber, all tools/hotends and also add an unlimited number of your own “top widgets” for example showing cpu temperature, fan speed - well anything that is a number (for now) that you can get back from running a command.
 ### WebcamTab (0.2.0)
+Show webcam stream in separate tab
 
 _**To be checked: **_
 AutoBIM / Physical Button / OctoPrint-LightControls
