@@ -93,8 +93,8 @@ This pluggin seesm to work in BCM as it convert to BCM.
 ```
 sudo nano ~/oprint/lib/python3.7/site-packages/octoprint_psucontrol/__init__.py
 ```
-### Safety Printer (1.1.0)
-This plugin interfaces with Safety Printer MCU to improve your printer's safety.
+### Safety Printer (1.1.0) (disabled)
+This plugin interfaces with Safety Printer MCU to improve your printer's safety. But on my printer the connection does not work. Not sure what is this safety CPU...
 ### Simple Emergency Stop (1.0.4)
 A simple plugin that add an emergency stop buton on NavBar.
 Gcode M112 with big button
