@@ -15,6 +15,9 @@ GPIO.cleanup()
 ```
 Note : the cleanup command may make some strange things when the RPI does turn of, like restarting LEDs or relay
 
+### AutoBIM
+A bed tramming utility for OctoPrint using ABL
+
 ### Autoscroll (0.0.3) 
 Turn on/off terminal autoscroll when scrolling up/down. No config.
 ### Bed Visualizer (1.0.0) (not activated)
@@ -35,6 +38,8 @@ G28            ; home all axes
 Turns off heaters after specified time being on and unused. Timout at 300s for Bed and Hotend.
 ### Creality-2x-temperature-reporting-fix (0.0.4) 
 Fixes the temperature reporting from Creality printers. No config
+### Dashboard (1.19.5) 
+A dashboard tab for Octoprint
 ### DisplayLayerProgress Plugin (1.25.4) (not installed)
 All by default 
 ### Emergency Stop Simplified (0.1.1) 
@@ -62,12 +67,20 @@ A plugin for a better integration of Klipper into OctoPrint.
 ### Octolapse (0.4.1) (disabled for the moment)
 Create stabilized timelapses of your 3d prints. Highly customizable, loads of presets, lots of fun.
 ### OctoLight (0.1.1) (not installed, replace by OctoRelay)
+### OctoRelay (1.2.0) 
+A plugin, that add's buttons to the navbar, toggleing GPIO on the RPi. It can be used for turning on and off relays.
 Pin 38 not inverted
 ### Octoprint-Display-ETA (1.1.3) (not installed)
+### Print Scheduler (0.0.4)
+Plugin that allows to schedule prints to run at a specified time.
+### PrintTimeGenius Plugin (2.2.8)
+Use a gcode pre-analysis to provide better print time estimation
 ### PSU Control (0.1.11)
 Control ATX/AUX power supply.
 GPIO mode : "Board" with pin 37 (inverted)
 Automatic turn on with connect when power on and off with 5mn delay and 50° limit
+### Safety Printer (1.1.0)
+This plugin interfaces with Safety Printer MCU to improve your printer's safety.
 ### Simple Emergency Stop (1.0.4)
 A simple plugin that add an emergency stop buton on NavBar.
 Gcode M112 with big button
@@ -83,10 +96,10 @@ Show the temperatures of everything in the navbar/topbar of OctoPrint. It can di
 Show webcam stream in separate tab
 
 _**To be checked: **_
-AutoBIM / Physical Button / OctoPrint-LightControls
+# Physical Button : Add physical buttons to OctoPrint
+# OctoPrint-LightControls : Adds easily configurable PWM Light controls to Octoprint Control Tab, but not easy as a PWM signal may not pass to the ATTINY
+# The Spaghetti Detective : to detect if the print has failed (need an account on their server)
 
-### InlineConfirm and GPIO shutdown to be installed
-### need to check OctoRelay to replace octoLight
 
 ### List of path to change the GPIO mode (BCM of BOARD) :
 ```
@@ -95,13 +108,6 @@ nano ~/oprint/lib/python2.7/site-packages/octoprint_emergencystopsimplified/__in
 nano ~/oprint/lib/python2.7/site-packages/octoprint_octolight/__init__.py
 nano ~/oprint/lib/python2.7/site-packages/octoprint_psucontrol/__init__.py
 ```
-
-### Safety Printer
-### Print Scheduler
-### PrintTimeGenius
-### Dashboard
-### The Spaghetti Detective
-
 
 BACKUP : list of plugin detected when I run the Python3 upgrade (https://octoprint.org/blog/2020/09/10/upgrade-to-py3/)  > should be in line with the list that has been updated in this page. Plugins installed and detected :
 
