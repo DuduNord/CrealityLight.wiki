@@ -16,7 +16,7 @@ GPIO.cleanup()
 Note : the cleanup command may make some strange things when the RPI does turn of, like restarting LEDs or relay
 
 ### AutoBIM
-A bed tramming utility for OctoPrint using ABL
+A bed tramming utility for OctoPrint using ABL. Does 
 
 ### Autoscroll (0.0.3) 
 Turn on/off terminal autoscroll when scrolling up/down. No config.
@@ -49,6 +49,7 @@ Adds the ability to prevent printing within rectangular or circular regions of t
 ### Floating Navbar (0.3.4)
 Simple plugin that makes the navbar float and always display on top. No config
 ### Fullscreen Plugin (0.0.6) 
+Open webcam in fullscreen mode
 ### LightsOut (0.1.2) (Removed)
 All by default 
 ### GPIO Control (1.0.1) (cannot be installed)
