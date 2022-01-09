@@ -56,3 +56,5 @@ sudo uhubctl -l 1-1 -p 2 -a 1
 _**Now, why it would not work ?**_
 
 Just because this library does also turn off the data communication, but also the USB hub itself (from what I see). So when the printer is connected, detected by octoprint, turning off the USB power does also terminate the communication. NO WAY TO PRINT then...  So I wil lhave to still leave with my tape....
+
+![](https://github.com/DuduNord/CrealityLight/blob/main/For_Wiki/USB-TAPE.png)
