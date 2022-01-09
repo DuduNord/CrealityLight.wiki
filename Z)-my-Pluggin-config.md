@@ -43,7 +43,10 @@ A dashboard tab for Octoprint
 ### DisplayLayerProgress Plugin (1.25.4) (not installed)
 All by default 
 ### Emergency Stop Simplified (0.1.1) 
-Simple plugin reacting to a physical emergency stop button. Need to configure the pin as GPIO=37 or BCM = 26
+Simple plugin reacting to a physical emergency stop button. Should be configured as BCM but you cansearch "GPIO.setmode(GPIO.BCM)". Need to configure the pin as BCM = 26 (GPIO=37)
+```
+sudo nano ~/oprint/lib/python3.7/site-packages/octoprint_emergencystopsimplified/__init__.py
+```
 ### Exclude Region (0.3.0) 
 Adds the ability to prevent printing within rectangular or circular regions of the currently active gcode file. All by default 
 ### Floating Navbar (0.3.4)
@@ -54,7 +57,10 @@ Open webcam in fullscreen mode
 All by default 
 ### GPIO Control (1.0.1) (cannot be installed)
 ### GPIO Shutdown (1.0.4) 
-A plugin that shutdown the Rasperry Pi if you connect ground to one of the selected GPIO ports.
+A plugin that shutdown the Rasperry Pi if you connect ground to one of the selected GPIO ports. Should be in BCM mode from the beggining. You can check in :
+```
+sudo nano ~/oprint/lib/python3.7/site-packages/octoprint_GPIOShutdown/__init__.py
+```
 ### InlineConfirm (1.1.4)
 Removes the confirm dialogs from the print state controls and replaces them with clicking the button twice.
 ### LED Strip Control (0.3.7) (not installed)
@@ -69,8 +75,11 @@ A plugin for a better integration of Klipper into OctoPrint.
 Create stabilized timelapses of your 3d prints. Highly customizable, loads of presets, lots of fun.
 ### OctoLight (0.1.1) (not installed, replace by OctoRelay)
 ### OctoRelay (1.2.0) 
-A plugin, that add's buttons to the navbar, toggleing GPIO on the RPi. It can be used for turning on and off relays.
+A plugin, that add's buttons to the navbar, toggleing GPIO on the RPi. It can be used for turning on and off relays. Seems to be in BCM mode. 
 Pin 38 not inverted
+```
+sudo nano ~/oprint/lib/python3.7/site-packages/octoprint_octorelay/__init__.py
+```
 ### Octoprint-Display-ETA (1.1.3) (not installed)
 ### Print Scheduler (0.0.4)
 Plugin that allows to schedule prints to run at a specified time.
@@ -80,6 +89,10 @@ Use a gcode pre-analysis to provide better print time estimation
 Control ATX/AUX power supply.
 GPIO mode : "Board" with pin 37 (inverted)
 Automatic turn on with connect when power on and off with 5mn delay and 50° limit
+This pluggin seesm to work in BCM as it convert to BCM. 
+```
+sudo nano ~/oprint/lib/python3.7/site-packages/octoprint_psucontrol/__init__.py
+```
 ### Safety Printer (1.1.0)
 This plugin interfaces with Safety Printer MCU to improve your printer's safety.
 ### Simple Emergency Stop (1.0.4)
