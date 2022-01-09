@@ -43,7 +43,7 @@ A dashboard tab for Octoprint
 ### DisplayLayerProgress Plugin (1.25.4) (not installed)
 All by default 
 ### Emergency Stop Simplified (0.1.1) 
-Simple plugin reacting to a physical emergency stop button.
+Simple plugin reacting to a physical emergency stop button. Need to configure the pin as GPIO=37 or BCM = 26
 ### Exclude Region (0.3.0) 
 Adds the ability to prevent printing within rectangular or circular regions of the currently active gcode file. All by default 
 ### Floating Navbar (0.3.4)
