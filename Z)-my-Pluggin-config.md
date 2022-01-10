@@ -56,7 +56,7 @@ Open webcam in fullscreen mode
 ### LightsOut (0.1.2) (Removed)
 All by default 
 ### GPIO Control (1.0.1) (cannot be installed)
-### GPIO Shutdown (1.0.4) 
+### GPIO Shutdown (1.0.4)  > to be changed for "ShutdownButtonLEDBuzzer" ?
 A plugin that shutdown the Rasperry Pi if you connect ground to one of the selected GPIO ports. Should be in BCM mode from the beggining. You can check in :
 ```
 sudo nano ~/oprint/lib/python3.7/site-packages/octoprint_GPIOShutdown/__init__.py
@@ -110,6 +110,7 @@ Show the temperatures of everything in the navbar/topbar of OctoPrint. It can di
 Show webcam stream in separate tab
 
 _**To be checked: **_
+# ShutdownButtonLEDBuzzer : add busser + LED + off button on the PI > 
 # Physical Button : Add physical buttons to OctoPrint
 # OctoPrint-LightControls : Adds easily configurable PWM Light controls to Octoprint Control Tab, but not easy as a PWM signal may not pass to the ATTINY
 # The Spaghetti Detective : to detect if the print has failed (need an account on their server)
